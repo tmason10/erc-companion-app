@@ -1,28 +1,41 @@
 {
   "expo": {
-    "name": "erc-companion-app",
-    "slug": "erc-companion-app",
-    "version": "1.0.0",
+    "name": "ERC Companion",
+    "slug": "erc-companion",
+    "version": "0.1.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "erccompanionapp",
-    "userInterfaceStyle": "automatic",
+    "scheme": "erccompanion",
+    "userInterfaceStyle": "dark",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/images/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#0a0f1a"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.genesislegacy.erccompanion",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "ERC Companion uses your location to find nearby operators and show your position on the map.",
+        "NSLocationAlwaysUsageDescription": "ERC Companion uses background location during emergency activations.",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true,
+          "NSAllowsLocalNetworking": true
+        }
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#0a0f1a"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "package": "com.genesislegacy.erccompanion",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
     },
     "web": {
       "bundler": "metro",
@@ -30,7 +43,11 @@
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router"
+      "expo-router",
+      "expo-location",
+      "expo-sqlite",
+      "expo-notifications",
+      "expo-secure-store"
     ],
     "experiments": {
       "typedRoutes": true

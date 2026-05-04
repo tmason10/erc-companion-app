@@ -1,0 +1,88 @@
+{
+  "rules-1": {
+    "0": "rules-1_s0.wav",
+    "1": "rules-1_s1.wav",
+    "3": "rules-1_s3.wav",
+    "5": "rules-1_s5.wav"
+  },
+  "rules-2": {
+    "0": "rules-2_s0.wav",
+    "1": "rules-2_s1.wav",
+    "4": "rules-2_s4.wav"
+  },
+  "rules-3": {
+    "0": "rules-3_s0.wav",
+    "2": "rules-3_s2.wav"
+  },
+  "operating-1": {
+    "0": "operating-1_s0.wav",
+    "1": "operating-1_s1.wav",
+    "3": "operating-1_s3.wav",
+    "5": "operating-1_s5.wav"
+  },
+  "operating-2": {
+    "0": "operating-2_s0.wav",
+    "2": "operating-2_s2.wav"
+  },
+  "waves-1": {
+    "0": "waves-1_s0.wav",
+    "2": "waves-1_s2.wav",
+    "3": "waves-1_s3.wav"
+  },
+  "electrical-1": {
+    "0": "electrical-1_s0.wav",
+    "2": "electrical-1_s2.wav",
+    "4": "electrical-1_s4.wav"
+  },
+  "setup-1": {
+    "0": "setup-1_s0.wav",
+    "2": "setup-1_s2.wav",
+    "4": "setup-1_s4.wav"
+  },
+  "circuits-1": {
+    "0": "circuits-1_s0.wav",
+    "2": "circuits-1_s2.wav",
+    "4": "circuits-1_s4.wav"
+  },
+  "antennas-1": {
+    "0": "antennas-1_s0.wav",
+    "2": "antennas-1_s2.wav",
+    "4": "antennas-1_s4.wav"
+  },
+  "safety-1": {
+    "0": "safety-1_s0.wav",
+    "2": "safety-1_s2.wav",
+    "4": "safety-1_s4.wav"
+  },
+  "emops-1": {
+    "0": "emops-1_s0.wav",
+    "2": "emops-1_s2.wav",
+    "4": "emops-1_s4.wav",
+    "6": "emops-1_s6.wav"
+  },
+  "electrical-2": {
+    "0": "electrical-2_s0.wav",
+    "2": "electrical-2_s2.wav",
+    "4": "electrical-2_s4.wav"
+  },
+  "waves-2": {
+    "0": "waves-2_s0.wav",
+    "2": "waves-2_s2.wav",
+    "4": "waves-2_s4.wav"
+  },
+  "antennas-2": {
+    "0": "antennas-2_s0.wav",
+    "2": "antennas-2_s2.wav",
+    "4": "antennas-2_s4.wav"
+  },
+  "safety-2": {
+    "0": "safety-2_s0.wav",
+    "2": "safety-2_s2.wav",
+    "4": "safety-2_s4.wav"
+  },
+  "setup-2": {
+    "0": "setup-2_s0.wav",
+    "2": "setup-2_s2.wav",
+    "3": "setup-2_s3.wav"
+  }
+}
